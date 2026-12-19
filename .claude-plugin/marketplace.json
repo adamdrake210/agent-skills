@@ -1,6 +1,9 @@
 {
   "name": "adamdrake-skills",
-  "owner": { "name": "Adam Drake" },
+  "description": "Adam Drake's skills for shipping software with coding agents.",
+  "owner": {
+    "name": "Adam Drake"
+  },
   "plugins": [
     {
       "name": "adamdrake-skills",
