@@ -1,0 +1,11 @@
+{
+  "name": "adamdrake-skills",
+  "owner": { "name": "Adam Drake" },
+  "plugins": [
+    {
+      "name": "adamdrake-skills",
+      "source": "./",
+      "description": "Skills for shipping software with coding agents."
+    }
+  ]
+}

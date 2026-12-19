@@ -1,0 +1,8 @@
+{
+  "name": "adamdrake-skills",
+  "version": "0.1.0",
+  "description": "Skills for shipping software with coding agents: verify changes in a real browser, review and ship PRs, plan issues in worktrees, write decision records, and run retros on agent sessions.",
+  "author": { "name": "Adam Drake", "url": "https://www.adamdrake.dev" },
+  "homepage": "https://github.com/adamdrake210/agent-skills",
+  "license": "MIT"
+}
